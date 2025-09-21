@@ -8,6 +8,7 @@ import ClientManagement from './ClientManagement'
 import Communications from './Communications'
 import ProjectManagement from './ProjectManagement'
 import InvoiceManagement from './InvoiceManagement'
+import ConsumerFeedback from './ConsumerFeedback'
 import LoginForm from './LoginForm'
 
 function NavigationBar({ user, logout, activeTab, setActiveTab }) {
@@ -16,7 +17,8 @@ function NavigationBar({ user, logout, activeTab, setActiveTab }) {
     { key: 'clients', label: 'Clients' },
     { key: 'communications', label: 'Communications' },
     { key: 'projects', label: 'Projects' },
-    { key: 'invoices', label: 'Invoices' }
+    { key: 'invoices', label: 'Invoices' },
+    { key: 'feedback', label: 'Feedback' }
   ]
 
   return (
@@ -101,6 +103,8 @@ export default function MainApp() {
         return <ProjectManagement />
       case 'invoices':
         return <InvoiceManagement />
+      case 'feedback':
+        return <ConsumerFeedback />
       case 'settings':
         return (
           <Container fluid className="p-4">

@@ -1,5 +1,5 @@
 import { Nav } from 'react-bootstrap'
-import { Users, MessageSquare, FolderOpen, FileText, BarChart3, Settings } from 'lucide-react'
+import { Users, MessageSquare, FolderOpen, FileText, BarChart3, Settings, MessageCircle } from 'lucide-react'
 
 export default function Sidebar({ activeTab, setActiveTab }) {
   const navItems = [
@@ -8,6 +8,7 @@ export default function Sidebar({ activeTab, setActiveTab }) {
     { key: 'communications', icon: MessageSquare, label: 'Communications' },
     { key: 'projects', icon: FolderOpen, label: 'Projects' },
     { key: 'invoices', icon: FileText, label: 'Invoices' },
+    { key: 'feedback', icon: MessageCircle, label: 'Feedback' },
     { key: 'settings', icon: Settings, label: 'Settings' }
   ]
 
